@@ -8,22 +8,19 @@
   * [[Connections]]
 * Software
 * * Flashing 
-  * [[IDF]]
-  * [[Arduino]]
+  * * [[IDF]]
+  * * [[Arduino]]
 
 ***
-
-  * [[Streams-http-gateway]]
-  * [[Keepy]]
-  * [[Python Wallet]]
-
+[[Raspberri Pi]]
 * Hardware
   * [[BOM]]
   * [[Connections]]
 * Softare
   * [[Streams-http-gateway]]
   * [[Keepy]]
-  * [[TTGO]]
+  * [[Python Wallet]]
+
 ***
 
 [[Mobile]]
