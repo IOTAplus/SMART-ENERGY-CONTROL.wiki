@@ -3,7 +3,6 @@
 [[Gateway and Wallet]]
 * Hardware
   * [[BOM]]
-  * [[Connections]]
 * Software
   * [[Streams-http-gateway]]
   * [[Keepy]]
