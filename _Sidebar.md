@@ -2,7 +2,7 @@
 ***
 [[Gateway and Wallet]]
 * Hardware
-  * [[BOM]]
+  * [[BOM-Gateway]]
 * Software
   * [[Streams-http-gateway]]
   * [[Keepy]]
@@ -12,7 +12,7 @@
 
 [[TTGO / ESP32]]
 * Hardware
-  * [[BOM-Gateway]]
+  * [[BOM]]
   * [[Connections]]
 * Software
   * [[TTGO Code Modification]]
