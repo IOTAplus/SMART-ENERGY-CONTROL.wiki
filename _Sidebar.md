@@ -7,8 +7,10 @@
   * [[BOM]]
   * [[Connections]]
 * Software
-  * Flashing 
-  * [[TTGO Firmware]]
+* * Flashing 
+  * [[IDF]]
+  * [[Arduino]]
+
 ***
 
   * [[Streams-http-gateway]]
