@@ -4,5 +4,5 @@ For this project I used a Paspberry Pi 3b but you actually could use any system 
 
 * [Streams-http-gateway](https://github.com/iot2tangle/Streams-http-gateway) 
 * [Keepy](https://github.com/iot2tangle/Keepy)
-* [Python Wallet]https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet)
+* [Python Wallet](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet)
 
