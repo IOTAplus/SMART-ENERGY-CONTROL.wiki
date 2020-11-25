@@ -2,6 +2,9 @@
 
 # Connections from TTGO to the Relais
 
+Please make sure you connect on the low voltage side.
+![Relay](https://arduinogetstarted.com/images/tutorial/relay-pinout.jpg)
+
 | TTGO        |Relais   
 | ------------- |:-------------:|
 | Pin 21        |  S|
