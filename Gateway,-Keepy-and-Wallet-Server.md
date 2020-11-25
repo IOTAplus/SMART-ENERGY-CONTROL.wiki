@@ -38,4 +38,6 @@ BUFFER_SIZE=10
 
 # Installation of the [Python Wallet](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet)
 
-
+First install Pyhon:
+```sudo apt update
+sudo apt install python3 idle3```
