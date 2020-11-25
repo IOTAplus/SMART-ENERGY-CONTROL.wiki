@@ -13,5 +13,10 @@ If you want to make changes you will see it's programed modular and you could ad
 [Download here](https://www.dropbox.com/sh/zvhucifkoikak4l/AAB877s_hO2utaJ0Pj87WVDfa?dl=0) the uncompiled version.
 
 
-## Installation with the compiled [Android app]()
-You can download the compiled android .apk it from [here]()
+## Installation with the compiled [Android app](https://www.dropbox.com/s/84shfjkve9oxs51/IOTA%2BSmartHome.apk?dl=0)
+
+Download directly with your phone the compiled android .apk from [here](https://www.dropbox.com/s/84shfjkve9oxs51/IOTA%2BSmartHome.apk?dl=0)
+You maybe have to allow to install third party applications / from anknown sources.
+Watch [here](http://www.android.pk/blog/tutorials/how-to-enable-third-party-apps-installation-on-android-phones/.
+) how you can do that.
+
