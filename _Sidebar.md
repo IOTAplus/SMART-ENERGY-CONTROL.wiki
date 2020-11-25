@@ -7,10 +7,8 @@
   * [[BOM]]
   * [[Connections]]
 * Software
-  * [[Flashing]] 
-    * [[IDF]]
-    * [[Arduino]]
-
+  * [[TTGO Code Modification]]
+  * [[Flashing]]
 ***
 [[Raspberri Pi]]
 * Hardware
