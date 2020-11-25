@@ -1,15 +1,5 @@
 [[HOME]] 
 ***
-
-[[TTGO / ESP32]]
-
-* Hardware
-  * [[BOM]]
-  * [[Connections]]
-* Software
-  * [[TTGO Code Modification]]
-  * [[Flashing]]
-***
 [[Gateway and Wallet]]
 * Hardware
   * [[BOM]]
@@ -20,6 +10,16 @@
   * [[Python Wallet]]
 
 ***
+
+[[TTGO / ESP32]]
+* Hardware
+  * [[BOM]]
+  * [[Connections]]
+* Software
+  * [[TTGO Code Modification]]
+  * [[Flashing]]
+***
+
 
 [[Mobile]]
 * Hardware
