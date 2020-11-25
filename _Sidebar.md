@@ -6,12 +6,14 @@
 * Hardware
   * [[BOM]]
   * [[Connections]]
-* Softare
+* Software
+  * Flashing 
+  * [[TTGO Firmware]]
+***
+
   * [[Streams-http-gateway]]
   * [[Keepy]]
-  * [[TTGO]]
-***
-[[Python Wallet]]
+  * [[Python Wallet]]
 
 * Hardware
   * [[BOM]]
