@@ -73,4 +73,6 @@ node = 'https://nodes.thetangle.org:443'
 
 ```
 
+Finally run the python with the command:
+```python /post_balance_address.py```
 
