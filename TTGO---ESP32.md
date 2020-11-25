@@ -1,4 +1,4 @@
-![TTGO Connected with ACS712 and Relais](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/e49f9e74-9c17-45f8-afac-23cb80b790de.jpg)
+[![TTGO Connected with ACS712 and Relais](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/e49f9e74-9c17-45f8-afac-23cb80b790de%20-%20Kopie.jpg)]
 
 # Introduction
 
