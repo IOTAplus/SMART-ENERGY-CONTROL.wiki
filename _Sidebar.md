@@ -1,12 +1,10 @@
 [[HOME]] 
 ***
 [[Gateway, Keepy and Wallet Server]]
-* Hardware
-  * [[BOM-Gateway]]
 * Software
-  * [[Streams-http-gateway]]
-  * [[Keepy]]
-  * [[Python Wallet]]
+  * [Streams-http-gateway]()
+  * [Keepy]()
+  * [[PythonWallet]]
 
 ***
 
