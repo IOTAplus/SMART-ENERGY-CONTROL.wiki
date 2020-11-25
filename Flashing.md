@@ -19,9 +19,9 @@ Now you can flash the firmware to the board with the following command
 if it does't detect the right COM PORT try this:
 
 ```idf.py -p COM1 flash```
+If you face problems you can use also the Arduino app to do the upload.
 ***
 
-If you face problems you can use also the Arduino app to do the upload.
 
 ## Flashing over Arduino
 
