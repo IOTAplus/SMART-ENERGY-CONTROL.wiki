@@ -38,6 +38,13 @@ BUFFER_SIZE=10
 
 # Installation of the [Python Wallet](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet)
 
-First install Pyhon:
-```sudo apt update
-sudo apt install python3 idle3```
+If you are doing it on a Raspberry Pi first install Pyhon like this:
+```sudo apt update```
+```sudo apt install python3 idle3```
+
+If you are using another operating system you can just follow [this](sudo apt update
+sudo apt install python3 idle3) guide to install it.
+
+After you installed python lets go to the [post_balance_address.py] https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet file and make 
+some changes
+
