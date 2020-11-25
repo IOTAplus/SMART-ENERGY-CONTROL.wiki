@@ -1,17 +1,7 @@
-Components	Part number	Q.ty	Price (tipically)
-ESP32-CAM	113990580	1	10$
-FTDI232	201832	1	10$
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
 
 | Components	| Part number   | Q.ty  |Price (tipically)
 | ------------- |:-------------:| -----:|-----------------:
-|TTGO           | right-aligned | $1600 |
-| ACS712        | centered      |   $12 |
-| Relais        | are neat      |    $1 |
+| TTGO          | [TTGO](https://www.banggood.com/TTGO-T-Display-ESP32-CP2104-WiFi-bluetooth-Module-1_14-Inch-LCD-Development-Board-LILYGO-for-Arduino-products-that-work-with-official-Arduino-boards-p-1522925.html?utm_source=googleshopping&utm_medium=cpc_organic&gmcCountry=CH&utm_content=minha&utm_campaign=minha-ch-en-pc&currency=CHF&createTmp=1&utm_source=googleshopping&utm_medium=cpc_bgs&utm_content=xibei&utm_campaign=xibei-ssc-ch-warehouse-all-0922&cur_warehouse=UK) |     1 | 10$
+| ACS712        | centered      |       |
+| Relais        | are neat      |     1 |
 
