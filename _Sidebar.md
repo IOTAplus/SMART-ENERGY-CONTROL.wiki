@@ -8,8 +8,8 @@
   * [[Connections]]
 * Software
 * * Flashing 
-  * * [[IDF]]
-  * * [[Arduino]]
+* * * [[IDF]]
+* * * [[Arduino]]
 
 ***
 [[Raspberri Pi]]
