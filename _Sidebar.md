@@ -3,7 +3,7 @@
 [[Gateway, Keepy and Wallet Server]]
 * Software
   * [Streams-http-gateway]()
-  * [Keepy]()
+  * [Keepy](https://github.com/iot2tangle/Keepy)
   * [[PythonWallet]]
 
 ***
