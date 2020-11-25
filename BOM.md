@@ -6,5 +6,5 @@
 | Relais        | [Relais](https://www.galaxus.ch/en/s1/product/acs712-sensor-electronics-modules-8193978?gclsrc=ds&gclsrc=ds)      |     1 | 4$
 | LED Lamp | [LED](https://www.reichelt.com/ch/de/led-5-mm-bedrahtet-rot-5-mcd-60--led-5mm-2ma-rt-p21627.html?PROVID=2808&gclid=CjwKCAiAnvj9BRA4EiwAuUMDf4LytdpEjwGv7ao9chOvG5fp72vGqP20uMangznA93wCwf4ZlMNdYRoC0FcQAvD_BwE)|1|0.1$
 |USB-C | [USB-Cable](https://www.microspot.ch/de/mobiltelefon-tablet-wearables/mobiltelefon/mobiltelefon-tablet-kabel-adapter--c413000/intertronic-usb-c-kabel-usb-3-0-usb-typ-c-1-m--p0001860850?gclsrc=ds&gclsrc=ds)| 1|2-15$|
-|Power Adapter|[Power Bank]()|1||20$|
+|Power Adapter|[Power Bank]()|1|20$|
 
