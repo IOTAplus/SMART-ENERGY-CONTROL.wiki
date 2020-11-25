@@ -19,11 +19,4 @@
 
 
 [[Mobile]]
-* Hardware
-  * [[BOM-Mobile]]
-* Software
-    * [[Smart Home]]
-
-
-***
-[[Run the app]]
+* [[Run the app]]
