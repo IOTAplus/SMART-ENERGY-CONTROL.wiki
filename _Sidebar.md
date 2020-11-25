@@ -16,7 +16,7 @@
 * Hardware
   * [[BOM]]
   * [[Connections]]
-* Softare
+* Software
   * [[Streams-http-gateway]]
   * [[Keepy]]
   * [[Python Wallet]]
