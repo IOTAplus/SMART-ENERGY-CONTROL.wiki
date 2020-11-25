@@ -45,17 +45,20 @@ If it doesn't work check the "-10.0" version ending. It's maybe old.
 
 # Installation of the [Python Wallet](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet)
 
+If you want that the TTGO will charge for the energy cumsumed you have to make this running aswell otherwise just skip this step.
+
+This app is a small one file wallet. It can check the balance on your SEED and search the last unused address. After it found these 2 informations it post's it to keepy. The TTGO will note that and add it as balance. If you have various TTGO connected, each one would add the new balance. So you maybe want to increase the Wh price.
+
 If you are doing it on a Raspberry Pi first install Pyhon like this:
 ```sudo apt update```
 ```sudo apt install python3 idle3```
 
-If you are using another operating system you can just follow [this](sudo apt update
-sudo apt install python3 idle3) guide to install it.
+If you are using another operating system you can just follow [this](https://raspberrytips.com/install-mariadb-raspberry-pi/) guide to install it.
 
 After you installed python lets go to the [post_balance_address.py](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet) file and make some changes between the lines 11 and 18.
 * Change your SEED to yours. If you dont have one you can write just a different one(yes this works). But dont change the amount of caracters and just use "A"-"Z" in caps lock and "9" as number, nothing else.
-* change the URL to the one where keepy received post requests
-* change the node to one you like
+* Change the URL to the one where keepy received post requests
+* Change the node to one you like
 
 ```
 #--------------------------------------------------------------------------------------------------------------------
