@@ -43,3 +43,4 @@ If you charge the energy consumption you will need the  <a href="https://github.
 As mentioned if you dont want to charge IOTA for the energy used you will have to run the TTGO and the Mobile app otherwise you have to make the Python Walletprogramm also running. 
 You can run this on the same system you run the iot2tangle "keepy" and "gateway".
 
+In my case I had all 3 programms Keepy, the Gateway and the Python Wallet running on the Raspberry Pi
