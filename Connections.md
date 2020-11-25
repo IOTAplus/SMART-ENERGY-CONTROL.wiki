@@ -43,5 +43,5 @@ When everything works and you dont have to touch anything on the project start p
 |  5V+                |                 |    NO   |               
 |                      |      +          |     C      |
 |                    |       -      | | -    |
-|  GND- |-|||
+|  GND- |||-|
 
