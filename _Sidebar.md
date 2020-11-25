@@ -11,6 +11,16 @@
   * [[Keepy]]
   * [[TTGO]]
 ***
+[[Python Wallet]]
+
+* Hardware
+  * [[BOM]]
+  * [[Connections]]
+* Softare
+  * [[Streams-http-gateway]]
+  * [[Keepy]]
+  * [[TTGO]]
+***
 
 [[Mobile]]
 * Hardware
