@@ -7,9 +7,9 @@
   * [[BOM]]
   * [[Connections]]
 * Software
-*  Flashing 
-*  [[IDF]]
-*  [[Arduino]]
+  * Flashing 
+  * [[IDF]]
+  * [[Arduino]]
 
 ***
 [[Raspberri Pi]]
