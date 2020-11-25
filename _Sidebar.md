@@ -22,7 +22,7 @@
 
 [[Mobile]]
 * Hardware
-  * [[BOM]]
+  * [[BOM-Mobile]]
 * Software
     * [[Smart Home]]
 
