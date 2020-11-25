@@ -23,3 +23,23 @@ Choose the calibration factor after measuring the real current.
 //---------------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------------
 ```
+
+## [The JSONConverter_Mobile.ino](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/TTGO/programm/JSONConverter_Mobile.ino)
+
+In this file between the lines 5 and 11 you can find the sensor String.
+IF you have connected just one TTGO you can let it how it is. 
+If you connect a second you you have to change it to make it on the Mobile app visible
+as seperated device.
+
+```
+//--------------------------------------   //
+// THE SENSOR NAME.CHANGE THE NAME IF YOU  //
+// CONNECT VARIOUS TTGO SIMULTANIUSLY      //
+//                                         //    
+     String sensor = "TTGO-Relais";        //
+//                                         //
+//-----------------------------------------//
+```
+
+## [The JSONConverter_Mobile.ino](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/TTGO/programm/JSONConverter_Mobile.ino)
+
