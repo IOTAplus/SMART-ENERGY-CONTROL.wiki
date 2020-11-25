@@ -26,8 +26,8 @@ If you let the will TTGO device name how it is you can make it look like the fol
 # Installation of [Keepy](https://github.com/iot2tangle/Keepy)
 Make the installation process like described but make sure that you make in the 
 
-[.env File]https://github.com/iot2tangle/Keepy/blob/main/.env.example
-the change to ```BUFFER_ENABLED=TRUE```and set the ```BUFFER_SIZE=20```.
+[.env File](https://github.com/iot2tangle/Keepy/blob/main/.env.example)
+the modification to ```BUFFER_ENABLED=TRUE```and set the ```BUFFER_SIZE=20```.
 
 ```
 GATEWAY_URL=http://YOUR_GATEWAY_IP:8080/sensor_data
