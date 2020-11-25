@@ -36,6 +36,13 @@ BUFFER_ENABLED=FALSE
 BUFFER_SIZE=10
 ```
 
+If you are doing it on the Raspbery Pi you maybe get an error when doing this:
+```sudo apt install git nodejs npm mysql-server```
+
+you can fix this with installing mariadb instead. 
+```sudo apt install mariadb-server-10.0```
+If it doesn't work check the "-10.0" version ending. It's maybe old.
+
 # Installation of the [Python Wallet](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet)
 
 If you are doing it on a Raspberry Pi first install Pyhon like this:
@@ -45,6 +52,21 @@ If you are doing it on a Raspberry Pi first install Pyhon like this:
 If you are using another operating system you can just follow [this](sudo apt update
 sudo apt install python3 idle3) guide to install it.
 
-After you installed python lets go to the [post_balance_address.py] https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet file and make 
-some changes
+After you installed python lets go to the [post_balance_address.py](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/PythonWallet) file and make some changes between the lines 11 and 18.
+* Change your SEED to yours. If you dont have one you can write just a different one(yes this works). But dont change the amount of caracters and just use "A"-"Z" in caps lock and "9" as number, nothing else.
+* change the URL to the one where keepy received post requests
+* change the node to one you like
+
+```
+#--------------------------------------------------------------------------------------------------------------------
+# This is a demonstration seed, always generate your own seed!
+my_seed = 'EDFCUGAMUKFUTSNERKXBVFTMRPGQRLFMYOHHSVCYDTZRJWULKHKRTGCEUMPD9NPFGWFTRTKLQSQRWZDMY'
+# This is a demonstration url, put yours. It's the one for keepy it's the same for the TTGO / ESP32!
+url = "http://192.168.1.200:3002/messages"
+# This node should work but you can use your own or another one. Here you find more: https://thetangle.org/nodes 
+node = 'https://nodes.thetangle.org:443'
+#--------------------------------------------------------------------------------------------------------------------
+
+```
+
 
