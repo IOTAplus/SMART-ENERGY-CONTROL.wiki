@@ -2,6 +2,7 @@
 ***
 
 [[TTGO / ESP32]]
+
 * Hardware
   * [[BOM]]
   * [[Connections]]
@@ -9,6 +10,14 @@
   * [[Streams-http-gateway]]
   * [[Keepy]]
   * [[TTGO]]
-[[Mobile]]
+***
 
-[[TTGO ESP32]]
+[[Mobile]]
+* Hardware
+* [[Android Handy]]
+* Softare
+* [[Smart Home]]
+[[Run the app]]
+
+***
+
