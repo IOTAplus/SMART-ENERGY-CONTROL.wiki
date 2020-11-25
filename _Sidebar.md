@@ -1,6 +1,6 @@
 [[HOME]] 
 ***
-[[Gateway Keepy and Wallet Server]]
+[[Gateway, Keepy and Wallet Server]]
 * Hardware
   * [[BOM-Gateway]]
 * Software
