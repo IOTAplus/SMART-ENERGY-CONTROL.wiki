@@ -1,7 +1,7 @@
 # Flashing the TTGO firmware to the TTGO
 
 There are actually different ways. 
-The easier one would be with the Arduino app, the other with Arduino app:
+The easier one would be with the Arduino app, the other with Arduino app.
 
 ## Flashing with ESP-IDF
 It is mandatory to have the esp-idf 4.0, version or above.
