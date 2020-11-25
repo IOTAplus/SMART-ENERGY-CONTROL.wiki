@@ -8,8 +8,8 @@
   * [[Connections]]
 * Software
   * Flashing 
-  * [[IDF]]
-  * [[Arduino]]
+    * [[IDF]]
+    * [[Arduino]]
 
 ***
 [[Raspberri Pi]]
@@ -25,9 +25,9 @@
 
 [[Mobile]]
 * Hardware
-* [[BOM]]
+  * [[BOM]]
 * Software
-* * [[Smart Home]]
+    * [[Smart Home]]
 
 
 ***
