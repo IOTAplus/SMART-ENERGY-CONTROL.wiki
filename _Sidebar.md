@@ -12,7 +12,7 @@
 
 [[TTGO / ESP32]]
 * Hardware
-  * [[BOM]]
+  * [[BOM-Gateway]]
   * [[Connections]]
 * Software
   * [[TTGO Code Modification]]
