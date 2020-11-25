@@ -21,10 +21,10 @@ Connect them like that to be able to switch "ON" and "OFF".
 
 Connect the Pins like that to be able to measure.
 
-| TTGO        | ACS712          | Extern 5v |
+| TTGO        | ACS712          | Extern 5V source |
 | ------------- |:-------------:|:----------:
-| Pin 21        |  Signal|
-| G / GND          |  - / Ground|
-| 5V          |  + / 5v|
+| Pin 36        |  out/Analog out|
+|           | VCC| + / 5V
+|           | GND| - / GND
 
 
