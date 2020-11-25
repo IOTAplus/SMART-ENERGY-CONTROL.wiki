@@ -5,7 +5,7 @@
 Please make sure you connect on the low voltage side.
 ![Relay](https://www.circuitbasics.com/wp-content/uploads/2015/11/5V-Relay-Pinout1-1024x478.png)
 
-## Pin Connections
+## Relais Pin Connections
 
 Connect them like that to be able to switch "ON" and "OFF".
 
@@ -19,7 +19,7 @@ Connect them like that to be able to switch "ON" and "OFF".
 
 ![ACS712 Pins](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw4krl.com%2Fwp-content%2Fuploads%2FACS712.jpg&f=1&nofb=1)
 
-## Pin Connections
+## ACS712 Pin Connections
 
 Connect the Pins like that to be able to measure.
 
@@ -37,7 +37,8 @@ I really recommend you to use a 5V LED and a 5V energy source like a powerbank o
 As the ACS712 measures AC and not DC it will show strange numbers but to test it works ok. 
 When everything works and you dont have to touch anything on the project start planing to connect the real AC.   
 
-## High Power Circuit Pins Connections 
+## High Power Circuit Pin Connections
+ 
 | Extern Energy Source| ACS712          | Relay | CONSUMER(LED Lamp)
 | --------------------|:---------------:|:-----:|:-------------:|
 |  5V+                |                 |    NO   |               
