@@ -1,4 +1,4 @@
-# SMART ENERGY CONTROLL
+# SMART ENERGY CONTROL
 Welcome to the SMART-ENERGY-CONTROLL wiki!
 
 ## Introduction
