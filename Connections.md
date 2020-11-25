@@ -5,9 +5,26 @@
 Please make sure you connect on the low voltage side.
 ![Relay](https://www.circuitbasics.com/wp-content/uploads/2015/11/5V-Relay-Pinout1-1024x478.png)
 
+## Pin Connections
+
+Connect them like that to be able to switch "ON" and "OFF".
+
 | TTGO        |Relais   
 | ------------- |:-------------:|
 | Pin 21        |  Signal|
-| G          |  - / Ground|
+| G / GND          |  - / Ground|
 | 5V          |  + / 5v|
+
+# Connections from the TTGO to the ACS712
+
+![ACS712 Pins](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw4krl.com%2Fwp-content%2Fuploads%2FACS712.jpg&f=1&nofb=1)
+
+Connect the Pins like that to be able to measure.
+
+| TTGO        | ACS712          | Extern 5v |
+| ------------- |:-------------:|:----------:
+| Pin 21        |  Signal|
+| G / GND          |  - / Ground|
+| 5V          |  + / 5v|
+
 
