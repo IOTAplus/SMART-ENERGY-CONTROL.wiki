@@ -6,7 +6,7 @@ This is about Smart Home, Smart Energy Controll and Data Marketplace
 
 The first Smart Homes already exist smart Citys are in planing. Machines will work far away following your commands. 
 You need to trust the incoming data to make decisions about further actions of the machine. Maybe to switch something "OFF" or "ON".
-In many cases this decicions can be made already before like: "Charge an amount per energy used and shut down if there are no more balance."   
+In many cases this decicions can be made already before like: "Charge an amount per energy used and shut down if there isno more balance."   
 
 ## The Problem
 
