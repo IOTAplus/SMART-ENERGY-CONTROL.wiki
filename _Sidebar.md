@@ -1,12 +1,12 @@
 [[HOME]]
 [[TTGO / ESP32]]
 * Hardware
-* * [[BOM]]
-* * [[Connections]]
+  * [[BOM]]
+  * [[Connections]]
 * Softare
-* * [[Streams-http-gateway]]
-* * [[Keepy]]
-* * [[]]
+  * [[Streams-http-gateway]]
+  * [[Keepy]]
+  * [[TTGO]]
 [[Mobile]]
 
 [[TTGO ESP32]]
