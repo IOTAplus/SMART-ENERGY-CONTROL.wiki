@@ -10,7 +10,7 @@
   * [[TTGO Code Modification]]
   * [[Flashing]]
 ***
-[[Raspberri Pi]]
+[[Gateway and Wallet]]
 * Hardware
   * [[BOM]]
   * [[Connections]]
