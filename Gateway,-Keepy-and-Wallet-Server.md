@@ -72,7 +72,8 @@ node = 'https://nodes.thetangle.org:443'
 #--------------------------------------------------------------------------------------------------------------------
 
 ```
+## Run the Python Wallet
+Finally run the python script with the command: 
 
-Finally run the python with the command:
 ```python /post_balance_address.py```
 
