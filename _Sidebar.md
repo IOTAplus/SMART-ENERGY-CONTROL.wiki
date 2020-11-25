@@ -7,7 +7,7 @@
   * [[BOM]]
   * [[Connections]]
 * Software
-  * Flashing 
+  * [[Flashing]] 
     * [[IDF]]
     * [[Arduino]]
 
