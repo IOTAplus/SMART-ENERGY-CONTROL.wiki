@@ -3,21 +3,27 @@
 There are actually different ways. 
 If you prefer the terminal solution go for this:
 
+## Flashing with ESP-IDF
 It is mandatory to have the esp-idf 4.0, version or above.
 
 It is also required to have a TTGO library to compile the project.
 
-After installing it open esp-idf and run the following command in the AIcam folder
+Install it and open the esp-idf and finally run the command below in the TTGO folder
 
 ```idf.py all```
 
-Now it it possible to flash the firmware into the board with the command
+Now you can flash the firmware to the board with the following command
 
-idf.py flash
+```idf.py flash```
 
-if it does not detect automatically the COM PORT use the command
+if it does't detect the right COM PORT try this:
 
-idf.py -p COM1 flash
+```idf.py -p COM1 flash```
 ***
 
-If you face problems you can use also the Arduino app to do so.
+If you face problems you can use also the Arduino app to do the upload.
+
+## Flashing over Arduino
+
+If you decide to flash over arduino just follow this guide:
+[How to start with TTGO ESP32 T-Display in Arduino IDE](https://www.youtube.com/watch?v=qj9dN-Ginxc)
