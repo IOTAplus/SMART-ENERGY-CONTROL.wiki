@@ -25,9 +25,9 @@
 
 [[Mobile]]
 * Hardware
-* [[Android Handy]]
+* [[BOM]]
 * Software
-* [[Smart Home]]
+* * [[Smart Home]]
 
 
 ***
