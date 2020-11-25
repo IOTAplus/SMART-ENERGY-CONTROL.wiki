@@ -25,7 +25,7 @@
 [[Mobile]]
 * Hardware
 * [[Android Handy]]
-* Softare
+* Software
 * [[Smart Home]]
 
 
