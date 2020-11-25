@@ -3,6 +3,7 @@ Welcome to the SMART-ENERGY-CONTROLL wiki!
 
 ## Introduction
 
-If you want to safely transfer data you need safe data to decide to switch an device on or off.
-With this project the dataflow is backed up with the IOTA tecnology using stream. 
-if you choose to charge for the energy used than the payment is handled by the  <a href="https://github.com/IOTAplus/SMART-ENERGY-CONTROLL/tree/main/PythonWallet">Python Wallet!</a>  over  
+You need to trust the incoming data to decide to switch an device remotely "ON" or "OFF".
+This project uses the IOTA tecnology stream to back up the dataflow in the tangle. 
+
+You can choose to charge for the consumed energy. If you charge for the energy you will need the  <a href="https://github.com/IOTAplus/SMART-ENERGY-CONTROLL/tree/main/PythonWallet">Python Wallet!</a>  
