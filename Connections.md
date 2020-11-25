@@ -7,7 +7,7 @@ Please make sure you connect on the low voltage side.
 
 | TTGO        |Relais   
 | ------------- |:-------------:|
-| Pin 21        |  S|
-| G          |  -|
-| 5V          |  +|
+| Pin 21        |  Signal|
+| G          |  - / Gound|
+| 5V          |  + / 5v|
 
