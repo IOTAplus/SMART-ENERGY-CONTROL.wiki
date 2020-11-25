@@ -36,3 +36,10 @@ The TTGO counts now the balance down to 0. So there is an additional tool needed
 It is a programm which contains a very small IOTA Wallet. It checks the balance and the last save address where people can send IOTA to and post it to keepy and from there to the IOTA tangle. Install it on any device which can run python. If you have running the iot2tangle Gateway, Keepy, the Python wallet and at least one TTGO with relais and ACS712 you can check the mobile app. Add the keepy url you are sending to with the other devices. Now you can watch all data and controll the devices connected.
 
 If you charge the energy consumption you will need the  <a href="https://github.com/IOTAplus/SMART-ENERGY-CONTROLL/tree/main/PythonWallet">Python Wallet!</a>  
+
+## What do I have to know to make this project run by myself
+
+
+As mentioned if you dont want to charge IOTA for the energy used you will have to run the TTGO and the Mobile app otherwise you have to make the Python Walletprogramm also running. 
+You can run this on the same system you run the iot2tangle "keepy" and "gateway".
+
