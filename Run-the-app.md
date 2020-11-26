@@ -31,7 +31,6 @@ If you clicked the "Add Gateway" button twice you will see that your URL is in t
 These URLs you put here and nothing else will be stored on your device. 
 So when you restart the app or your system, these URLs will appear again when you start the Smart Home app.
 
->T
 
 # App
 Click on the button "App" if you just put in the right URL, the TTGO and the Server with Keepy and the Gateway is set up and running than you can see now all devices sending data to Keepy and shows them up as sepparate buttons.
