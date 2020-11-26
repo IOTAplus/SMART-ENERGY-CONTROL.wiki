@@ -54,11 +54,14 @@ Click the button "Me". If you have running the Pyhton Wallet(because you chose t
 
 
 As you see there is not just the Device name and the sensorname but also the amount of IOTA the Gateway has.
-The question now is how to charge the Server / Gateway / Python Wallet. As you maybe remember the Python Wallet app sends the last unused address to keepy. This information is used here. Just click on the Gateway Button. 
+The question now is how to charge the Server / Gateway / Python Wallet. As you maybe remember the Python Wallet app sends the last unused address to keepy. This information is used here. Just click on the Gateway Button to switch the view.
 
 ![Me-balance](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/me2.png)
 
 Here you see a QR code, which contains the IOTA address. Scan it to copy and paste it in your favourite IOTA Wallet and send some IOTAs to it to charge your devices with balance / credits so that they work. 
 
-If you are on the Android app you will ask me: "But how do I scan my phone screen?"
-The solution: Just click on the QR-Code(it will appear like grey like in the pic above) and it will automatically copy it into your clipboard. Just go to your favourite IOTA Wallet and send some IOTAs there.
+If you are on the Android app you will ask me: 
+"But how do I scan my phone screen?"
+
+The solution(Android and Windows): 
+Just click on the QR-Code(it will appear like grey like in the pic above) and it will automatically copy it into your clipboard. Just go to your favourite IOTA Wallet and send some IOTAs there.
