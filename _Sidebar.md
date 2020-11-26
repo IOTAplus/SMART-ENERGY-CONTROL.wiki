@@ -2,7 +2,7 @@
 ***
 [[Gateway, Keepy and Wallet Server]]
 * Software
-  * [Streams-http-gateway]()
+  * [Streams-http-gateway](https://github.com/iot2tangle/Streams-http-gateway)
   * [Keepy](https://github.com/iot2tangle/Keepy)
   * [PythonWallet](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/wiki/Gateway%2C-Keepy-and-Wallet-Server)
 
