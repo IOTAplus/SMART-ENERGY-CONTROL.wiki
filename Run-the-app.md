@@ -65,3 +65,10 @@ If you are on the Android app you will ask me:
 
 The solution(Android and Windows): 
 Just click on the QR-Code(it will appear like grey like in the pic above) and the IOTA address will automatically be copied into your clipboard. Just go to your favourite IOTA Wallet and send some IOTAs there.
+
+
+Here we are. Thank you very much for watching my work.
+
+You can always write me if you have some nove ideas for the app. We can maybe work togheter on it to make it greater.
+
+
