@@ -3,7 +3,7 @@
 Welcome to the SMART ENERGY CONTROLL WIKI!
 This is about Smart Home, Smart Energy Controll and Data Marketplace
 
-[Watch the Project Video](https://www.powtoon.com/embed/eKk2WBgknBg)
+[Watch the Project Video.](https://www.powtoon.com/embed/eKk2WBgknBg)
 
 ## Introduction
 
