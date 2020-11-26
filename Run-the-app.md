@@ -35,7 +35,7 @@ So when you restart the app or your system, these URLs will appear again when yo
 # App
 Click on the button "App" if you just put in the right URL, the TTGO and the Server with Keepy and the Gateway is set up and running than you can see now all devices sending data to Keepy and shows them up as sepparate buttons.
 
-Just tap it to switch now the Rellay "ON" and "OFF"!
+Just tap it to switch the Rellay "ON" and "OFF"! The Information arrives fast but the TTGO has just one prozessor and cannot do things while doing others. So we have to waite passing a full loop of the TTGO untill it react. All togheter takes like 10 seconds. 
 
 ![App](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/Screenshot%202020-11-26%20003823.png)
 
