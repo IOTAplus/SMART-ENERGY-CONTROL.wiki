@@ -66,3 +66,5 @@ In my case I had all 3 programms Keepy, the Gateway and the Python Wallet runnin
 * [Top lines in the Smart Home App](https://pngtree.com/freebackground/abstract-pink-blue-waves-isolated-on-white_1151999.html)
 
 * [Icon made by Freepik from www.flaticon.com](https://www.flaticon.com/)
+![Watch the Project Video](https://www.powtoon.com/embed/eKk2WBgknBg)
+
