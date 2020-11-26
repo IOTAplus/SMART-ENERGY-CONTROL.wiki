@@ -21,7 +21,7 @@ The connection of the cloned local data witch the channelID makes it possible to
 ### IOTA SMART HOME -> ON AND OFF
 This is a solution how to securely read the energy consumption data of any AC device(with small changes also DC devices).
 
-Setup this example project and monitor some data like Watt or the consumed Energy directly on the Android or Windows Smart Home app. You can connect as many TTGO or other devices (just sending data with the correct JSON format) as you want. The Android app will automatically recognize and show them up. You dont just receive the energy data you can controll each device seperated over the phone to switch "ON" and "OFF" a rellay and so the the energy circuit. Connect to this circuit an device like a lamp and it will be controllable by just tapping a button on your app.
+Setup this example project and monitor some data like Watt or the consumed Energy directly on the Android or Windows Smart Home app. You can connect as many TTGO or other devices (just sending data with the correct JSON format) as you want. The Smart Home app will automatically recognize and show them up. You dont just receive the energy data you can controll each device seperated over the phone to switch "ON" and "OFF" a rellay and so the the energy circuit. Connect to this circuit an device like a lamp and it will be controllable by just tapping a button on your app.
 
 There is more.
 
