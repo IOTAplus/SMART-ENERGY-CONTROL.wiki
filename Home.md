@@ -3,6 +3,8 @@
 Welcome to the SMART ENERGY CONTROLL WIKI!
 This is about Smart Home, Smart Energy Controll and Data Marketplace
 
+[Watch the Project Video](https://www.powtoon.com/embed/eKk2WBgknBg)
+
 ## Introduction
 
 The first Smart Homes already exist smart Citys are in planing. Machines will work far away following your commands. 
@@ -66,5 +68,5 @@ In my case I had all 3 programms Keepy, the Gateway and the Python Wallet runnin
 * [Top lines in the Smart Home App](https://pngtree.com/freebackground/abstract-pink-blue-waves-isolated-on-white_1151999.html)
 
 * [Icon made by Freepik from www.flaticon.com](https://www.flaticon.com/)
-![Watch the Project Video](https://www.powtoon.com/embed/eKk2WBgknBg)
+
 
