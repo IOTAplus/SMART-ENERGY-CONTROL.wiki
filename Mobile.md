@@ -20,3 +20,6 @@ You maybe have to allow to install third party applications / from anknown sourc
 Watch [here](http://www.android.pk/blog/tutorials/how-to-enable-third-party-apps-installation-on-android-phones/.
 ) how you can do that.
 
+## Installation with the compiled [Windows app](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/tree/main/SmartHomeApp/windows)
+
+Just look for the .exe file and execute it
