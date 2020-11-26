@@ -18,5 +18,5 @@
 ***
 
 
-[[Mobile]]
+[[Smart Home App]]
 * [[Run the app]]
