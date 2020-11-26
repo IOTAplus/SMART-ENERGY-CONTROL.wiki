@@ -69,6 +69,7 @@ Just click on the QR-Code(it will appear like grey like in the pic above) and th
 
 Here we are. Thank you very much for watching my work.
 
-You can always write me if you have some nove ideas for the app. We can maybe work togheter on it to make it greater.
+You can always write me if you have some new ideas for the app, questions or whatever. 
+I can help you or we can maybe work togheter to make it better for everyone and a greener world.
 
 
