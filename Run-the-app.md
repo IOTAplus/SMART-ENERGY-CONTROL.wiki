@@ -64,4 +64,4 @@ If you are on the Android app you will ask me:
 "But how do I scan my phone screen?"
 
 The solution(Android and Windows): 
-Just click on the QR-Code(it will appear like grey like in the pic above) and it will automatically copy it into your clipboard. Just go to your favourite IOTA Wallet and send some IOTAs there.
+Just click on the QR-Code(it will appear like grey like in the pic above) and the IOTA address will automatically be copied into your clipboard. Just go to your favourite IOTA Wallet and send some IOTAs there.
