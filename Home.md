@@ -1,4 +1,4 @@
-![Title-pic](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/Download.png)
+![Title-pic](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/unknown.png)
 # SMART ENERGY CONTROL
 Welcome to the SMART ENERGY CONTROLL WIKI!
 This is about Smart Home, Smart Energy Controll and Data Marketplace
