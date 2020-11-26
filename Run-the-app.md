@@ -31,6 +31,7 @@ If you clicked the "Add Gateway" button twice you will see that your URL is in t
 These URLs you put here and nothing else will be stored on your device. 
 So when you restart the app or your system, these URLs will appear again when you start the Smart Home app.
 
+>T
 
 # App
 Click on the button "App" if you just put in the right URL, the TTGO and the Server with Keepy and the Gateway is set up and running than you can see now all devices sending data to Keepy and shows them up as sepparate buttons.
@@ -42,8 +43,10 @@ With small changes in unity this app could show also sensor datas of other proje
 The only thing to add would be which data are measured: like temperature, humidity and so on. The Icons are already in the Unity Folder.
 The app automatically generates for each - device name - a new button field. This works already, but like I mentioned the sensors field must be prepared, otherwise you will see a new device but the data field would be just empty. Everything is contructed modular and the app reacts dynamically on new devices connected.
  
-
+To delete an stored URL you have to write the exact URL in the inputfield and than click the button "Remove Gateway"
 
 # Me
+Click the button "Me". If you have running the Pyhton Wallet(because you chose to charge IOTAs for the Energy consumption) than it will appeare here.
+![Me](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/me1.1.png)
 
 
