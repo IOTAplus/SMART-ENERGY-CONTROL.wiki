@@ -1,10 +1,43 @@
-![Home](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/home.png)
-
 # How to use the: IOTA+ Smart Home App
 
 The Windows and The Android App have the same design.
 This guide works with both systems. Anyway it's very simple.
 
-The first page you will se it the "Home" page shown here up.
+
+# Home
+The first page you will se it the "Home" page shown here below.
+
+![Home](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/home.png)
+
+As you se it's just a welcome page with the information, that this is a iot2tangle hackathon project 2020 by IOTA+.
+
+# Add
+
+Click or tap on the "ADD" button.
+You should see this;
+
+
+Put now your Keepy URL into the inputfield and tap Add Gateway.
+
+![Home](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/add1.png)
+
+You can add as many URLs as you want. Maybe you want to connect to your devices outside your Wifi, so put the also your public URL. 
+If you have different Server / Gateway / Keepy URLs, here is the place you can connect all.
+The Smart Home app will than be able to communicate aswell with Keepy to get and send data.
+It also recognize automatically all Devices sending to the Keepy and shows them up as sepparate buttons.
+
+![Home](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/add3.png)
+
+
+Just by the way:
+With small changes in unity this app could show also sensor datas of other projects which use the same json format.
+The only thing to add would be which data are measured: like temperature, humidity and so on. The Icons are already in the Unity Folder.
+The app automatically generates for each - device name - a new button field. This works already, but like I mentioned the sensors field must be prepared, otherwise you will see a nee device but the data field would be just empty. Everything is contructed modular and the app reacts dynamically. 
+
+# App
+
+
+
+# Me
 
 
