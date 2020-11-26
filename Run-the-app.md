@@ -47,6 +47,10 @@ To delete an stored URL you have to write the exact URL in the inputfield and th
 
 # Me
 Click the button "Me". If you have running the Pyhton Wallet(because you chose to charge IOTAs for the Energy consumption) than it will appeare here.
+
 ![Me](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/me1.1.png)
 
 
+As you see there is not just the Device name and the sensorname but also the amount of IOTA the Gateway has.
+
+![Me-balance](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/me1.png)
