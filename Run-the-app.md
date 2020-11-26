@@ -5,7 +5,7 @@ This guide works with both systems. Anyway it's very simple.
 
 
 # Home
-The first page you will se it the "Home" page shown here below.
+The first page you will ses is the "Home" page shown here below.
 
 ![Home](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/home.png)
 
@@ -24,18 +24,24 @@ Put now your Keepy URL into the inputfield and tap Add Gateway.
 You can add as many URLs as you want. Maybe you want to connect to your devices outside your Wifi, so put the also your public URL. 
 If you have different Server / Gateway / Keepy URLs, here is the place you can connect all.
 The Smart Home app will than be able to communicate aswell with Keepy to get and send data.
-It also recognize automatically all Devices sending to the Keepy and shows them up as sepparate buttons.
 
 ![Home](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/add3.png)
 
+If you clicked the "Add Gateway" button twice you will see that your URL is in the app.
+These URLs you put here and nothing else will be stored on your device. 
+So when you restart the app or your system, these URLs will appear again when you start the Smart Home app.
+
+
+# App
+Click on the button "App" if you just put in the right URL, the TTGO and the Server with Keepy and the Gateway is set up and running than you can see now all devices sending data to Keepy and shows them up as sepparate buttons.
+
+![App](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/Screenshot%202020-11-26%20003823.png)
 
 Just by the way:
 With small changes in unity this app could show also sensor datas of other projects which use the same json format.
 The only thing to add would be which data are measured: like temperature, humidity and so on. The Icons are already in the Unity Folder.
-The app automatically generates for each - device name - a new button field. This works already, but like I mentioned the sensors field must be prepared, otherwise you will see a nee device but the data field would be just empty. Everything is contructed modular and the app reacts dynamically. 
-
-# App
-
+The app automatically generates for each - device name - a new button field. This works already, but like I mentioned the sensors field must be prepared, otherwise you will see a new device but the data field would be just empty. Everything is contructed modular and the app reacts dynamically on new devices connected.
+ 
 
 
 # Me
