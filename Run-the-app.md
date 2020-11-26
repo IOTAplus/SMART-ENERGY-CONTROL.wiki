@@ -36,6 +36,8 @@ So when you restart the app or your system, these URLs will appear again when yo
 # App
 Click on the button "App" if you just put in the right URL, the TTGO and the Server with Keepy and the Gateway is set up and running than you can see now all devices sending data to Keepy and shows them up as sepparate buttons.
 
+Just tap it to switch now the Rellay "ON" and "OFF"!
+
 ![App](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/Screenshot%202020-11-26%20003823.png)
 
 Just by the way:
@@ -48,9 +50,16 @@ To delete an stored URL you have to write the exact URL in the inputfield and th
 # Me
 Click the button "Me". If you have running the Pyhton Wallet(because you chose to charge IOTAs for the Energy consumption) than it will appeare here.
 
+
 ![Me](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/me1.1.png)
 
 
 As you see there is not just the Device name and the sensorname but also the amount of IOTA the Gateway has.
+The question now is how to charge the Server / Gateway / Python Wallet. As you maybe remember the Python Wallet app sends the last unused address to keepy. This information is used here. Just click on the Gateway Button. 
 
-![Me-balance](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/me1.png)
+![Me-balance](https://github.com/IOTAplus/SMART-ENERGY-CONTROL/blob/main/Images/me2.png)
+
+Here you see a QR code, which contains the IOTA address. Scan it to copy and paste it in your favourite IOTA Wallet and send some IOTAs to it to charge your devices with balance / credits so that they work. 
+
+If you are on the Android app you will ask me: "But how do I scan my phone screen?"
+The solution: Just click on the QR-Code(it will appear like grey like in the pic above) and it will automatically copy it into your clipboard. Just go to your favourite IOTA Wallet and send some IOTAs there.
